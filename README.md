@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Leonid! 👋
 
-<!--
-**GoryninLA/GoryninLA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Business Informatics student at RANEPA
 
-Here are some ideas to get you started:
+💻 Interested in Business Analysis, Data Analysis and Information Systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+
+- **Programming:** Python
+- **Databases:** PostgreSQL, MySQL, ClickHouse
+- **Tools:** DBeaver, pgAdmin, Git, GitHub
+- **Other:** SQL, database design, data analysis
+
+### Currently Learning
+
+- Advanced SQL
+- Python for data analysis
+- Business and system analysis
+
+### Featured Projects
+
+- [SQL Practice](https://github.com/GoryninLA/sql-practice) — PostgreSQL and ClickHouse assignments
+- [Python Projects](https://github.com/GoryninLA/python-projects) — Python programming and university projects
+
+### Contact
+
+- Email: goryninl@bk.ru
