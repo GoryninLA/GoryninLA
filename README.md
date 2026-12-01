@@ -1,8 +1,8 @@
-# Hi, I'm Leonid! 👋
+# Hi, I'm Leonid!
 
-🎓 Business Informatics student at RANEPA
+Business Informatics student at RANEPA
 
-💻 Interested in Business Analysis, Data Analysis and Information Systems.
+Interested in Business Analysis, Data Analysis and Information Systems.
 
 ### Technologies & Tools
 
